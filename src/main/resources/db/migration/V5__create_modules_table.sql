@@ -1,0 +1,10 @@
+CREATE TABLE MODULES(
+    id UUID PRIMARY KEY,
+    title VARCHAR(200) NOT NULL,
+    description VARCHAR(300) NOT NULL,
+    order_number INT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    course_id UUID NOT NULL,
+    FOREIGN KEY (course_id) REFERENCES COURSES (id)
+);

@@ -1,0 +1,9 @@
+CREATE TABLE COURSES (
+    id UUID PRIMARY KEY,
+    description VARCHAR(255) NOT NULL,
+    title VARCHAR(200) NOT NULL,
+    instructor_id UUID NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (instructor_id) REFERENCES users (id)
+);
